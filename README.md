@@ -1,5 +1,7 @@
 # Site Design Guru website
 
+Live site: https://sitedesign.guru
+
 Built with [Hugo](https://gohugo.io) and hosted on GitHub Pages. All the words, links, projects and testimonials live in Markdown files in `content/`. Pushing to `main` publishes the site.
 
 ## Preview on your computer
