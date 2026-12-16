@@ -1399,7 +1399,7 @@ section .col-lg-12.text-center > h2.chapter-tag:after {
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: #F27D26;
+    color: #6C2D8F;
 }
 
 .diy-copy h2 {
@@ -1740,7 +1740,7 @@ section .col-lg-12.text-center > h2.chapter-tag:after {
 
 .founder-copy .chapter-tag {
     margin: 0;
-    color: #F27D26;
+    color: #6C2D8F;
     opacity: 1;
 }
 

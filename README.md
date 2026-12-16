@@ -5,7 +5,8 @@ Built with [Hugo](https://gohugo.io) and hosted on GitHub Pages. All the words, 
 ## Preview on your computer
 
 ```sh
-hugo server
+npm install
+npm run dev
 ```
 
 Open http://localhost:1313. The page reloads as you save.
@@ -62,9 +63,12 @@ The build stops with an error if a file points to an image, icon or testimonial 
 GitHub Pages can't run PHP, so the old `mail/contact.php` handler is gone and messages go through [Web3Forms](https://web3forms.com).
 
 1. Create an access key at [web3forms.com](https://web3forms.com), using the address that should receive messages.
-2. Paste the key into `web3forms_key` in `content/homepage/contact.md`.
+2. For previews, add it to a `.env` file in the project folder, which git ignores: `HUGO_WEB3FORMS_KEY=your-key`.
+3. For the live site, add it in the repository under **Settings → Secrets and variables → Actions** as a secret named `WEB3FORMS_KEY`.
 
-The key is safe to publish. Until it is set, the form shows an error when submitted and Hugo prints a warning.
+This keeps the key out of the repository. Web3Forms needs it in the browser, so it still appears in the source of the published page.
+
+Without the key, a preview shows a warning and the form can't send. A published build stops with an error.
 
 File uploads need a paid Web3Forms plan. Once yours supports them, set `attachments: true`.
 

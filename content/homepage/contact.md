@@ -5,10 +5,8 @@ block: contact
 intro: Tell us a little about your project and what you need from us. We will get back to you in a few business days.
 testimonial: {name: dr-joseph-meeting, color: orange}
 
-# Where messages are sent. GitHub Pages cannot run PHP, so this is a Web3Forms
-# access key (see the README). The key is safe to publish. The form can't send
-# messages while it is empty.
-web3forms_key: "ca5c6e60-8588-4f54-996c-78dd94bcd5ec"
+# Messages go through Web3Forms. The access key isn't kept in this file: it comes
+# from HUGO_WEB3FORMS_KEY in .env and a GitHub secret (see the README).
 from_name: Site Design Guru website
 
 # File uploads need a paid Web3Forms plan. Set to true once yours supports them.
